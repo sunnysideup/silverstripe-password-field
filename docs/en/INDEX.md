@@ -11,6 +11,6 @@ To replace all PasswordFields, use the `Injector` to replace the class.
 
 SilverStripe\Core\Injector\Injector:
   SilverStripe\Forms\PasswordField:
-    class: Sunnysideup\PassswordField\Form\Fields\ShowPasswordField
+    class: Sunnysideup\PasswordField\Forms\ShowPasswordField
 
 ```

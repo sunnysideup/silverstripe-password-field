@@ -1,6 +1,6 @@
 <?php
 
-namespace Sunnysideup\PassswordField\Forms;
+namespace Sunnysideup\PasswordField\Forms;
 
 use SilverStripe\Forms\PasswordField;
 
