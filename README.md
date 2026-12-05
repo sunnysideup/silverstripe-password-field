@@ -8,13 +8,23 @@
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/password-field/d/monthly)](https://packagist.org/packages/sunnysideup/password-field)
 
 
-## Documentation
+## TL;DR
 
+### Default Predict
 
+Use 
 
- * [Developer Docs](docs/en/INDEX.md)
- * [User Guide](docs/en/userguide.md)
- * [API Docs](http://docs.ssmods.com/sunnysideup/password-field/classes.xhtml)
+`ShowPasswordField` instead of `PasswordField` in forms.
+
+To replace all PasswordFields, use the `Injector` to replace the class.
+
+```yml
+
+SilverStripe\Core\Injector\Injector:
+  SilverStripe\Forms\PasswordField:
+    class: Sunnysideup\PasswordField\Forms\ShowPasswordField
+
+```
 
 
 ## Requirements
